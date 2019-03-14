@@ -1,17 +1,18 @@
 [To Home page in English](https://github.com/bb84000/Progman/wiki)
 
-Welcome !
+Bienvenue !
 
-If you use to place applications shortcuts on the desktop, is not easy to find where is the shortcut of the 
-application you want to launch, as there are too many icons on the desktop.
+Si vous avez l'habitude de placer les raccourcis des applications sur le bureau, ce n'est pas facile de retrouver
+le raccourci de l'application que vous voulez lancer, parce qu'il y a trop d’icônes sur le bureau.
 
-Program Group Manager (Progman), is a miniature "sub-desktop" which groups several application shortcuts.
-The shortcut of the "sub-desktop" on the desktop can replace those of the applications its contain, saving space
-on the desktop and making easier launching of applications.
+Le Gestionnaire de Groupe de programmes (Progman), est un "sous-bureau" qui regroupe plusieurs raccourcis d'applications. le raccourci de  ce "sous-bureau" sur le bureau peut remplacer tous ceux des applications qu'il
+contient, réduisant l'encombrement sur le bureau et facilitant le lancement des applications.
 
 ![Program Group Manager](https://github.com/bb84000/Progman/blob/master/Images/progman_fr.jpg?raw=true)_
  
-Program Group Manager resurrect the Microsoft Windows 3 Program Manager.
+Vous pouvez créer autant de "sous-bureaux" que vous le souhaitez, chacune regroupant des applications par catégories, par exemple, "Jeux", "Communications", "vidéo", etc. chaque instance ayant son propre raccourci et sa configuration spécifique.
 
-Platform : Windows XP, 7, 8, 8.1, 10
-Development : Delphi 7
+Le Gestionnaire de Groupe de Programmes s'est inspiré du Gestionnaire de Programmes de Microsoft Windows 3.
+
+Plateforme : Windows XP, 7, 8, 8.1, 10
+Développement : Delphi 7
