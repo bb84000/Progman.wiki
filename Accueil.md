@@ -10,9 +10,10 @@ contient, réduisant l'encombrement sur le bureau et facilitant le lancement des
 
 ![Program Group Manager](https://github.com/bb84000/Progman/blob/master/Images/progman_fr.jpg?raw=true)_
  
-Vous pouvez créer autant de "sous-bureaux" que vous le souhaitez, chacune regroupant des applications par catégories, par exemple, "Jeux", "Communications", "vidéo", etc. chaque instance ayant son propre raccourci et sa configuration spécifique.
+Vous pouvez créer autant de "sous-bureaux" que vous le souhaitez, chacune regroupant des applications par catégories, par exemple, "Jeux", "Communications", "Vidéo", etc. chaque "sous-bureau" ayant son propre raccourci et sa configuration spécifique.
 
 Le Gestionnaire de Groupe de Programmes s'est inspiré du Gestionnaire de Programmes de Microsoft Windows 3.
 
 Plateforme : Windows XP, 7, 8, 8.1, 10
+Langue: Anglais, Français
 Développement : Delphi 7
