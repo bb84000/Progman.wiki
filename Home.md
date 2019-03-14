@@ -1,1 +1,1 @@
-Voir page d'accueil en Français
+[Voir page d'accueil en Français](https://github.com/bb84000/Progman/wiki/Accueil)
